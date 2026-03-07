@@ -72,3 +72,4 @@ htmlcov/
 # Jupyter Notebook
 # -----------------------------
 .ipynb_checkpoints/
+sync_db.json

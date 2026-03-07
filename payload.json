@@ -1,0 +1,52 @@
+{
+  "adds": [
+    {
+      "attributes": {
+        "parcel_id": "P011",
+        "owner_name": "Mary Antony",
+        "address": "741 Willow Ave",
+        "city": "Austin",
+        "state": "TX",
+        "zip": 78710,
+        "property_type": "Residential",
+        "bedrooms": 4,
+        "year_built": 2008,
+        "assessed_value": "$450000"
+      }
+    }
+  ],
+  "updates": [],
+  "deletes": []
+}
+
+
+{
+  "status": "success",
+  "delta": {
+    "adds": [],
+    "updates": [
+      {
+        "attributes": {
+          "ObjectId": 1,
+          "parcel_id": "P001",
+          "owner_name": "John Smith",
+          "address": "123 Main St",
+          "city": "Austin",
+          "state": "TX",
+          "zip": 78701,
+          "property_type": "Residential",
+          "bedrooms": 5,
+          "year_built": 1995,
+          "assessed_value": "$250000",
+          "GlobalID": "1e505e2f-5893-4634-9eb7-b636f71e03bc",
+          "CreationDate": 1772735298000,
+          "Creator": "lochans87",
+          "EditDate": 1772799462000,
+          "Editor": "lochans87"
+        }
+      }
+    ],
+    "deletes": [],
+    "serverGen": 904127
+  }
+}
